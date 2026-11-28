@@ -1,27 +1,47 @@
 {
   "_doc": "Template selfie portrait generator and filter settings. Drop-in JSON for per-game customization.",
   "isEnabled": true,
-  "disclaimerTitle": "⚠️ INITIATION ADVISORY",
+  "disclaimerTitle": "\u26a0\ufe0f INITIATION ADVISORY",
   "disclaimerText": "You are preparing to project your physical likeness into the realm of Aethelgard.\n\nYour portrait will be etched into the archives of the Invocators. Step forward if you are ready to bind your voice to the arcane.",
-  "disclaimerConfirmButton": "PROCEED TO INITIATION ➔",
+  "disclaimerConfirmButton": "PROCEED TO INITIATION \u2794",
   "disclaimerCancelButton": "CANCEL / KEEP DEFAULT",
-  "sourceDialogTitle": "📸 PORTRAIT CAPTURE",
+  "sourceDialogTitle": "\ud83d\udcf8 PORTRAIT CAPTURE",
   "sourceDialogSubtitle": "Snap a real selfie or select an existing photo to project your likeness into the game.",
-  "filterDialogTitle": "📸 PORTRAIT CALIBRATION",
+  "filterDialogTitle": "\ud83d\udcf8 PORTRAIT CALIBRATION",
   "filterDialogSubtitle": "Acoustic Resonance & Realm Attunement",
-  "filterConfirmButton": "ACCEPT PORTRAIT ✔",
-  "backgroundToggleLabel": "🌲 Realm Environment",
+  "filterConfirmButton": "ACCEPT PORTRAIT \u2714",
+  "backgroundToggleLabel": "\ud83c\udf32 Realm Environment",
   "backgroundToggleDescription": "AI person cutout over realm landscape",
   "availableBackgrounds": [
-    { "id": "forest", "label": "Ancient Forest", "assetPath": "environments/forest.png" },
-    { "id": "castle", "label": "High Keep", "assetPath": "environments/castle.png" },
-    { "id": "cave", "label": "Crystal Cavern", "assetPath": "environments/cave.png" },
-    { "id": "dungeon", "label": "Obsidian Vault", "assetPath": "environments/dungeon.png" },
-    { "id": "swamp", "label": "Rotting Fens", "assetPath": "environments/swamp.png" }
+    {
+      "id": "checkout_lanes",
+      "label": "Checkout Lanes",
+      "assetPath": "environments/checkout_lanes.png"
+    },
+    {
+      "id": "action_alley",
+      "label": "Action Alley",
+      "assetPath": "environments/action_alley.png"
+    },
+    {
+      "id": "loading_dock",
+      "label": "Loading Dock",
+      "assetPath": "environments/loading_dock.png"
+    },
+    {
+      "id": "electronics_counter",
+      "label": "Electronics",
+      "assetPath": "environments/electronics_counter.png"
+    },
+    {
+      "id": "breakroom",
+      "label": "Breakroom",
+      "assetPath": "environments/breakroom.png"
+    }
   ],
   "eyeEffect": {
     "enabledByDefault": true,
-    "label": "👁️ Astral Fatigue",
+    "label": "\ud83d\udc41\ufe0f Astral Fatigue",
     "description": "Sub-orbital dark shading from arcane exhaustion",
     "darkCenterColorHex": "#872D192A",
     "radiusFactor": 0.28,
@@ -29,18 +49,34 @@
   },
   "colorGrade": {
     "enabledByDefault": true,
-    "label": "🌙 Ethereal Tint",
+    "label": "\ud83c\udf19 Ethereal Tint",
     "description": "Atmospheric cyan-indigo realm grading",
     "colorMatrix": [
-      0.92, 0.00, 0.00, 0.0, -5.0,
-      0.00, 1.05, 0.00, 0.0, 8.0,
-      0.00, 0.00, 1.08, 0.0, 12.0,
-      0.00, 0.00, 0.00, 1.0, 0.0
+      0.92,
+      0.0,
+      0.0,
+      0.0,
+      -5.0,
+      0.0,
+      1.05,
+      0.0,
+      0.0,
+      8.0,
+      0.0,
+      0.0,
+      1.08,
+      0.0,
+      12.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
     ]
   },
   "scanlines": {
     "enabledByDefault": true,
-    "label": "📜 Archive Grain",
+    "label": "\ud83d\udcdc Archive Grain",
     "description": "Subtle archaic scanlines",
     "lineAlpha": 32,
     "lineSpacing": 3.8,

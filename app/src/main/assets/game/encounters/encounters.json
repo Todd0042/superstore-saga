@@ -27,7 +27,8 @@
           "hp": 85,
           "attack": 39
         }
-      ]
+      ],
+      "environmentId": "checkout_lanes"
     },
     {
       "id": "encounter_auditor_standoff",
@@ -55,7 +56,8 @@
           "bannerText": "MANDATORY RE-TRAINING ISSUED",
           "narrationText": "Auditor Vance writes up a Level 3 writeup for out-of-stock tag placement!"
         }
-      ]
+      ],
+      "environmentId": "action_alley"
     },
     {
       "id": "encounter_saturday_rush_wave",
@@ -83,7 +85,8 @@
           "hp": 169,
           "attack": 17
         }
-      ]
+      ],
+      "environmentId": "checkout_lanes"
     },
     {
       "id": "encounter_regional_showcase",
@@ -112,7 +115,8 @@
           "bannerText": "REGIONAL PRAISE INCOMING",
           "narrationText": "VP Vance flips open his leather portfolio to take note of your immaculate customer service!"
         }
-      ]
+      ],
+      "environmentId": "action_alley"
     },
     {
       "id": "encounter_slacker_showdown",
@@ -141,7 +145,8 @@
           "bannerText": "WEAPONIZED RESTROOM STALL",
           "narrationText": "The slacker attempts to stall the confrontation by claiming an emergency restroom break!"
         }
-      ]
+      ],
+      "environmentId": "action_alley"
     },
     {
       "id": "encounter_loss_prevention_standoff",
@@ -170,7 +175,8 @@
           "bannerText": "FORCED CONFESSION ULTIMATUM",
           "narrationText": "Clint slides a typed confession statement and pen across the metal desk, threatening police arrest unless you sign!"
         }
-      ]
+      ],
+      "environmentId": "security_office"
     },
     {
       "id": "encounter_henderson_showdown",
@@ -199,7 +205,8 @@
           "bannerText": "EMERGENCY EXECUTIVE DESPERATION",
           "narrationText": "Henderson slams his mahogany desk, waving termination notices and shouting that no associate leaves Store #1042 without signing an NDA!"
         }
-      ]
+      ],
+      "environmentId": "manager_suite"
     },
     {
       "id": "encounter_screamer_jack",
@@ -219,7 +226,8 @@
           "hp": 1386,
           "attack": 27
         }
-      ]
+      ],
+      "environmentId": "loading_dock"
     },
     {
       "id": "encounter_clopening_coupons",
@@ -255,7 +263,8 @@
           "hp": 259,
           "attack": 15
         }
-      ]
+      ],
+      "environmentId": "checkout_lanes"
     },
     {
       "id": "encounter_showcase_bangers",
@@ -291,7 +300,8 @@
           "hp": 103,
           "attack": 13
         }
-      ]
+      ],
+      "environmentId": "electronics_counter"
     },
     {
       "id": "encounter_go_back_golem",
@@ -311,7 +321,8 @@
           "hp": 517,
           "attack": 63
         }
-      ]
+      ],
+      "environmentId": "action_alley"
     },
     {
       "id": "encounter_forklift_cowboy",
@@ -332,7 +343,8 @@
           "hp": 942,
           "attack": 32
         }
-      ]
+      ],
+      "environmentId": "loading_dock"
     },
     {
       "id": "encounter_code_spark",
@@ -368,7 +380,8 @@
           "hp": 264,
           "attack": 18
         }
-      ]
+      ],
+      "environmentId": "checkout_lanes"
     },
     {
       "id": "encounter_sensor_meltdown",
@@ -396,7 +409,8 @@
           "hp": 154,
           "attack": 19
         }
-      ]
+      ],
+      "environmentId": "action_alley"
     },
     {
       "id": "encounter_ap_shakedown",
@@ -424,7 +438,8 @@
           "hp": 166,
           "attack": 18
         }
-      ]
+      ],
+      "environmentId": "locker_room"
     },
     {
       "id": "encounter_lockdown_dock",
@@ -453,7 +468,8 @@
           "hp": 473,
           "attack": 22
         }
-      ]
+      ],
+      "environmentId": "lockdown_backhall"
     },
     {
       "id": "encounter_lockdown_aisle4",
@@ -481,7 +497,8 @@
           "hp": 289,
           "attack": 21
         }
-      ]
+      ],
+      "environmentId": "lockdown_floor"
     },
     {
       "id": "encounter_lockdown_cash_office",
@@ -509,7 +526,8 @@
           "hp": 168,
           "attack": 14
         }
-      ]
+      ],
+      "environmentId": "cash_office"
     },
     {
       "id": "encounter_lockdown_server",
@@ -537,7 +555,8 @@
           "hp": 244,
           "attack": 17
         }
-      ]
+      ],
+      "environmentId": "server_room"
     },
     {
       "id": "encounter_last_line",
@@ -573,7 +592,8 @@
           "hp": 162,
           "attack": 20
         }
-      ]
+      ],
+      "environmentId": "lockdown_backhall"
     }
   ]
 }

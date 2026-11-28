@@ -387,7 +387,7 @@ The four store metrics ([`metrics.json`](app/src/main/assets/game/metrics/metric
 * The five `rival_*` enemies use the store staff's delivered sheets (`derrick`, `todd`, `marsha`, `chad`, `cheryl`).
 * `../voice-rpg-engine/scripts/sprite_coverage.sh superstore-saga` lists what the sprite contract still wants before a release build is allowed.
 
-`environments/environments.json` lists five 1344x768 pixel-art battle backdrops (`assets/environments/*.png`), each with its painted floor line (`artHorizon`) so combatants stand on the floor; the current fights use two of them (`DUNGEON` and `CASTLE`). Story scenes use the store backgrounds in `assets/story/`.
+[`environments/environments.json`](app/src/main/assets/game/environments/environments.json) maps **12 store battle environments** (`1376x768` landscape `.png`, `768x1376` portrait `_p.png`, and `1024x1024` foldable square `_s.png`, with `overlayType: "NONE"` and painted floor horizon `artHorizon`), and story scenes use the 9 store backgrounds in `assets/story/` (each with `.jpg`, `_p.jpg`, and `_s.jpg` variants).
 
 ---
 

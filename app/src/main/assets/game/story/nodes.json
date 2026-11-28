@@ -3963,7 +3963,8 @@
       "changeSceneId": "scene_checkout_concourse",
       "text": "TEAM RALLY AT THE FRONT! We have an amazing rush of morning shoppers in the concourse! Register Four is open, the lines are lively, and everyone is excited to check out! Let's assemble and give them five-star service!",
       "triggerBattleEncounterId": "encounter_register_rush",
-      "nextNodeId": "node_shift1_victory"
+      "nextNodeId": "node_shift1_victory",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift1_victory",
@@ -4065,10 +4066,30 @@
     {
       "id": "node_clockout_fingerprint",
       "flagRoutes": [
-        { "requiredFlags": ["role_cashier"], "nextNodeId": "node_shift2_cashier" },
-        { "requiredFlags": ["role_stocker"], "nextNodeId": "node_shift2_stocker" },
-        { "requiredFlags": ["role_unloader"], "nextNodeId": "node_shift2_unloader" },
-        { "requiredFlags": ["role_specialist"], "nextNodeId": "node_shift2_specialist" }
+        {
+          "requiredFlags": [
+            "role_cashier"
+          ],
+          "nextNodeId": "node_shift2_cashier"
+        },
+        {
+          "requiredFlags": [
+            "role_stocker"
+          ],
+          "nextNodeId": "node_shift2_stocker"
+        },
+        {
+          "requiredFlags": [
+            "role_unloader"
+          ],
+          "nextNodeId": "node_shift2_unloader"
+        },
+        {
+          "requiredFlags": [
+            "role_specialist"
+          ],
+          "nextNodeId": "node_shift2_specialist"
+        }
       ],
       "speakerId": "henderson",
       "side": "RIGHT",
@@ -4394,7 +4415,8 @@
       "changeSceneId": "scene_action_alley",
       "text": "SHIFT SEVEN: THE SATURDAY SUMMER FESTIVAL RUSH! Look outside\u2014the sun is blazing, parking lot is packed, and half the county is walking through our sliding doors for barbecue supplies! All hands on deck, team!",
       "triggerBattleEncounterId": "encounter_saturday_rush_wave",
-      "nextNodeId": "node_shift7_victory"
+      "nextNodeId": "node_shift7_victory",
+      "battleEnvironmentId": "action_alley"
     },
     {
       "id": "node_shift7_victory",
@@ -4561,7 +4583,8 @@
       "changeSceneId": "scene_action_alley",
       "text": "ASSOCIATES OF STORE #1042! Surprise announcement: District Vice President Vance just pulled into the parking lot for our Annual Regional Quality & Customer Service Showcase! This is our moment to shine! Let's give him a tour he will never forget!",
       "triggerBattleEncounterId": "encounter_regional_showcase",
-      "nextNodeId": "node_shift10_victory"
+      "nextNodeId": "node_shift10_victory",
+      "battleEnvironmentId": "action_alley"
     },
     {
       "id": "node_shift10_victory",
@@ -4856,7 +4879,8 @@
       "changeSceneId": "scene_checkout_concourse",
       "text": "SHIFT SEVEN: THE SATURDAY SUMMER FESTIVAL RUSH! Concourse is overflowing with happy shoppers buying picnic goods and grills! Lane 4 is the anchor of the whole front end! Rally together, team!",
       "triggerBattleEncounterId": "encounter_saturday_rush_wave",
-      "nextNodeId": "node_shift7_cashier_victory"
+      "nextNodeId": "node_shift7_cashier_victory",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift7_cashier_victory",
@@ -4937,7 +4961,8 @@
       "changeSceneId": "scene_checkout_concourse",
       "text": "REGIONAL INSPECTION SURPRISE! District VP Vance is observing front-end transaction velocity in person! Lane 4, show regional why Store #1042 is the standard of excellence!",
       "triggerBattleEncounterId": "encounter_regional_showcase",
-      "nextNodeId": "node_shift10_cashier_victory"
+      "nextNodeId": "node_shift10_cashier_victory",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift10_cashier_victory",
@@ -5115,7 +5140,8 @@
       "changeSceneId": "scene_loading_dock",
       "text": "SHIFT SEVEN: SATURDAY FESTIVAL RUSH! The floor is screaming for bulk charcoal, ice pallets, and propane tanks! The dock is our forward operating base\u2014let's keep the supply line rolling!",
       "triggerBattleEncounterId": "encounter_saturday_rush_wave",
-      "nextNodeId": "node_shift7_unloader_victory"
+      "nextNodeId": "node_shift7_unloader_victory",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift7_unloader_victory",
@@ -5196,7 +5222,8 @@
       "changeSceneId": "scene_loading_dock",
       "text": "UNANNOUNCED INSPECTION! District VP Vance is walking the Receiving Dock to examine warehouse logistics and OSHA safety standards! Let's give him a masterclass!",
       "triggerBattleEncounterId": "encounter_regional_showcase",
-      "nextNodeId": "node_shift10_unloader_victory"
+      "nextNodeId": "node_shift10_unloader_victory",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift10_unloader_victory",
@@ -5374,7 +5401,8 @@
       "changeSceneId": "scene_action_alley",
       "text": "SHIFT SEVEN: SATURDAY FESTIVAL RUSH! Everyone wants portable Bluetooth party speakers and outdoor smart displays! Let's power the festival vibe!",
       "triggerBattleEncounterId": "encounter_saturday_rush_wave",
-      "nextNodeId": "node_shift7_specialist_victory"
+      "nextNodeId": "node_shift7_specialist_victory",
+      "battleEnvironmentId": "electronics_counter"
     },
     {
       "id": "node_shift7_specialist_victory",
@@ -5455,7 +5483,8 @@
       "changeSceneId": "scene_action_alley",
       "text": "REGIONAL INSPECTION SURPRISE! District VP Vance is conducting a personal audit of the Specialty Electronics department! Time to demonstrate championship customer care!",
       "triggerBattleEncounterId": "encounter_regional_showcase",
-      "nextNodeId": "node_shift10_specialist_victory"
+      "nextNodeId": "node_shift10_specialist_victory",
+      "battleEnvironmentId": "electronics_counter"
     },
     {
       "id": "node_shift10_specialist_victory",
@@ -5540,9 +5569,24 @@
     {
       "id": "node_shift11_branch",
       "flagRoutes": [
-        { "requiredFlags": ["role_cashier"], "nextNodeId": "node_shift11_cashier" },
-        { "requiredFlags": ["role_unloader"], "nextNodeId": "node_shift11_unloader" },
-        { "requiredFlags": ["role_specialist"], "nextNodeId": "node_shift11_specialist" }
+        {
+          "requiredFlags": [
+            "role_cashier"
+          ],
+          "nextNodeId": "node_shift11_cashier"
+        },
+        {
+          "requiredFlags": [
+            "role_unloader"
+          ],
+          "nextNodeId": "node_shift11_unloader"
+        },
+        {
+          "requiredFlags": [
+            "role_specialist"
+          ],
+          "nextNodeId": "node_shift11_specialist"
+        }
       ],
       "speakerId": "narrator",
       "side": "CENTER_NARRATOR",
@@ -5900,7 +5944,8 @@
       "side": "CENTER_NARRATOR",
       "text": "10:50 PM. The return carts lurch. Melting ice cream, crushed cereal and a dozen go-backs slump together into one dripping heap, and it lurches toward your clean aisle!",
       "triggerBattleEncounterId": "encounter_go_back_golem",
-      "nextNodeId": "node_shift16_stocker"
+      "nextNodeId": "node_shift16_stocker",
+      "battleEnvironmentId": "action_alley"
     },
     {
       "id": "node_shift16_stocker",
@@ -6030,7 +6075,8 @@
       "side": "LEFT",
       "text": "Derrick kills the forklift and hops down, jabbing a finger: 'Nobody rats on me, rookie. Not you, not Donna.' Make him hear it.",
       "triggerBattleEncounterId": "encounter_forklift_cowboy",
-      "nextNodeId": "node_shift21_stocker"
+      "nextNodeId": "node_shift21_stocker",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift21_stocker",
@@ -6064,7 +6110,16 @@
       "changeSceneId": "scene_action_alley",
       "text": "SHIFT 22 HUDDLE CONFRONTATION! Todd demands to know why top-stock is backed up and pet food was plugged. Kyle points right at you: 'Rookie was supposed to zone that aisle!' Time to shut down the blame-shifting!",
       "triggerBattleEncounterId": "encounter_slacker_showdown",
-      "nextNodeId": "node_shift22_stocker_victory"
+      "nextNodeId": "node_shift22_stocker_victory",
+      "battleEnvironmentId": "action_alley",
+      "battleEnemies": [
+        {
+          "id": "slacker_boss",
+          "name": "Kyle",
+          "subtitle": "The Aisle Ghost",
+          "spriteId": "kyle"
+        }
+      ]
     },
     {
       "id": "node_shift22_stocker_victory",
@@ -6105,7 +6160,8 @@
       "side": "RIGHT",
       "text": "6:00 AM. The doors slide open and the coupon crowd charges Lane 4, binders first. Four hours of sleep, honey. Scan fast.",
       "triggerBattleEncounterId": "encounter_clopening_coupons",
-      "nextNodeId": "node_hub_cashier_act2"
+      "nextNodeId": "node_hub_cashier_act2",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift12_cashier",
@@ -6245,7 +6301,8 @@
       "side": "CENTER_NARRATOR",
       "text": "10:49 PM. The reshop carts tip, and the junk keeps coming: bags, boxes, a melting tub of rocky road, all rising into one shambling heap in your lane!",
       "triggerBattleEncounterId": "encounter_go_back_golem",
-      "nextNodeId": "node_shift16_cashier"
+      "nextNodeId": "node_shift16_cashier",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift16_cashier",
@@ -6400,7 +6457,16 @@
       "changeSceneId": "scene_checkout_concourse",
       "text": "SHIFT 22 FRONT-END CONFRONTATION! Front-End Lead Marsha calls a huddle over tanking scan velocities and massive reshop dump carts. Brenda points right at you: 'The rookie has been holding up lines!' Time to shut down the blame game!",
       "triggerBattleEncounterId": "encounter_slacker_showdown",
-      "nextNodeId": "node_shift22_cashier_victory"
+      "nextNodeId": "node_shift22_cashier_victory",
+      "battleEnvironmentId": "checkout_lanes",
+      "battleEnemies": [
+        {
+          "id": "slacker_boss",
+          "name": "Brenda",
+          "subtitle": "The Register Slacker",
+          "spriteId": "brenda"
+        }
+      ]
     },
     {
       "id": "node_shift22_cashier_victory",
@@ -6465,7 +6531,8 @@
       "side": "RIGHT",
       "text": "THE SCREAMER BUCKS! The jack shrieks like a banshee, slews under 2,400 pounds of water and swings its handle at your shins. Tame it before it takes out the dock plate!",
       "triggerBattleEncounterId": "encounter_screamer_jack",
-      "nextNodeId": "node_shift13_unloader"
+      "nextNodeId": "node_shift13_unloader",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift13_unloader",
@@ -6582,7 +6649,8 @@
       "side": "CENTER_NARRATOR",
       "text": "10:51 PM. The pile of broken pallets and ripped cardboard groans, shifts... and stands up. Every go-back the floor dumped on the dock tonight has become one lumbering heap!",
       "triggerBattleEncounterId": "encounter_go_back_golem",
-      "nextNodeId": "node_shift16_unloader"
+      "nextNodeId": "node_shift16_unloader",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift16_unloader",
@@ -6737,7 +6805,16 @@
       "changeSceneId": "scene_loading_dock",
       "text": "SHIFT 22 DOCK CONFRONTATION! Todd arrives to inspect unfinished freight and broken pallets. Derrick points right at you: 'Rookie refused to run the jack!' Time to stand up to the dock bully!",
       "triggerBattleEncounterId": "encounter_slacker_showdown",
-      "nextNodeId": "node_shift22_unloader_victory"
+      "nextNodeId": "node_shift22_unloader_victory",
+      "battleEnvironmentId": "loading_dock",
+      "battleEnemies": [
+        {
+          "id": "slacker_boss",
+          "name": "Derrick",
+          "subtitle": "The Phantom Unloader",
+          "spriteId": "derrick"
+        }
+      ]
     },
     {
       "id": "node_shift22_unloader_victory",
@@ -6802,7 +6879,8 @@
       "side": "RIGHT",
       "text": "The glass rattles under a dozen fists. 'OPEN THE CASE!' Nobody wants to hear that Chad has the keys. Hold the counter, {hero}!",
       "triggerBattleEncounterId": "encounter_showcase_bangers",
-      "nextNodeId": "node_shift13_specialist"
+      "nextNodeId": "node_shift13_specialist",
+      "battleEnvironmentId": "electronics_counter"
     },
     {
       "id": "node_shift13_specialist",
@@ -6918,7 +6996,8 @@
       "side": "CENTER_NARRATOR",
       "text": "10:49 PM. Behind the counter, the dumped heap of opened games and tangled cables twitches, knots itself together and rises, HDMI cords whipping like tentacles!",
       "triggerBattleEncounterId": "encounter_go_back_golem",
-      "nextNodeId": "node_shift16_specialist"
+      "nextNodeId": "node_shift16_specialist",
+      "battleEnvironmentId": "electronics_counter"
     },
     {
       "id": "node_shift16_specialist",
@@ -7073,7 +7152,16 @@
       "changeSceneId": "scene_action_alley",
       "text": "SHIFT 22 SPECIALTY SHOWDOWN! Todd audits missing inventory and untagged returns. Chad points at you: 'Rookie has been mishandling returns and missing sales!' Time to expose the poacher!",
       "triggerBattleEncounterId": "encounter_slacker_showdown",
-      "nextNodeId": "node_shift22_specialist_victory"
+      "nextNodeId": "node_shift22_specialist_victory",
+      "battleEnvironmentId": "electronics_counter",
+      "battleEnemies": [
+        {
+          "id": "slacker_boss",
+          "name": "Chad",
+          "subtitle": "The Credit Poacher",
+          "spriteId": "chad"
+        }
+      ]
     },
     {
       "id": "node_shift22_specialist_victory",
@@ -7137,9 +7225,24 @@
     {
       "id": "node_shift23_branch",
       "flagRoutes": [
-        { "requiredFlags": ["role_cashier"], "nextNodeId": "node_shift23_cashier" },
-        { "requiredFlags": ["role_unloader"], "nextNodeId": "node_shift23_unloader" },
-        { "requiredFlags": ["role_specialist"], "nextNodeId": "node_shift23_specialist" }
+        {
+          "requiredFlags": [
+            "role_cashier"
+          ],
+          "nextNodeId": "node_shift23_cashier"
+        },
+        {
+          "requiredFlags": [
+            "role_unloader"
+          ],
+          "nextNodeId": "node_shift23_unloader"
+        },
+        {
+          "requiredFlags": [
+            "role_specialist"
+          ],
+          "nextNodeId": "node_shift23_specialist"
+        }
       ],
       "speakerId": "narrator",
       "side": "CENTER_NARRATOR",
@@ -7470,7 +7573,8 @@
       "side": "LEFT",
       "text": "CODE SPARK! Lane 6 is yours, and the line is already past the gumball machines. Hold the line!",
       "triggerBattleEncounterId": "encounter_code_spark",
-      "nextNodeId": "node_shift27_stocker"
+      "nextNodeId": "node_shift27_stocker",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift27_stocker",
@@ -7551,7 +7655,8 @@
       "side": "CENTER_NARRATOR",
       "text": "Every bracket in baby formula strobes at once. Two ceiling domes drop on their cables, lenses locked on you: 'SHRINK EVENT DETECTED.'",
       "triggerBattleEncounterId": "encounter_sensor_meltdown",
-      "nextNodeId": "node_shift30_stocker"
+      "nextNodeId": "node_shift30_stocker",
+      "battleEnvironmentId": "action_alley"
     },
     {
       "id": "node_shift30_stocker",
@@ -7660,7 +7765,8 @@
       "changeSceneId": "scene_action_alley",
       "text": "SHIFT 34 REGIONAL AUDITOR STANDOFF! District Metric Auditor Vance conducts a surprise operational audit. Henderson and Todd try to blame floor associates for lagging scan scores. Stand your ground against the corporate clipboard!",
       "triggerBattleEncounterId": "encounter_auditor_standoff",
-      "nextNodeId": "node_shift34_stocker_victory"
+      "nextNodeId": "node_shift34_stocker_victory",
+      "battleEnvironmentId": "action_alley"
     },
     {
       "id": "node_shift34_stocker_victory",
@@ -7809,7 +7915,8 @@
       "side": "RIGHT",
       "text": "CODE SPARK! My register's jammed, the alarms are screaming and the line is to the doors. Rookie, take them!",
       "triggerBattleEncounterId": "encounter_code_spark",
-      "nextNodeId": "node_shift27_cashier"
+      "nextNodeId": "node_shift27_cashier",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift27_cashier",
@@ -7925,7 +8032,8 @@
       "side": "LEFT",
       "text": "'SENSOR ALERT, AISLE 9.' Again. Then the dome over Lane 4 drops on its cable and starts flashing at YOU.",
       "triggerBattleEncounterId": "encounter_sensor_meltdown",
-      "nextNodeId": "node_shift30_cashier"
+      "nextNodeId": "node_shift30_cashier",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift30_cashier",
@@ -8033,7 +8141,8 @@
       "changeSceneId": "scene_checkout_concourse",
       "text": "SHIFT 34 REGIONAL AUDITOR STANDOFF! District Auditor Vance inspects Register Lane 4 with a compliance checklist. Henderson attempts to blame cashiers for queue bottlenecks. Defend your front end!",
       "triggerBattleEncounterId": "encounter_auditor_standoff",
-      "nextNodeId": "node_shift34_cashier_victory"
+      "nextNodeId": "node_shift34_cashier_victory",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift34_cashier_victory",
@@ -8147,7 +8256,8 @@
       "side": "LEFT",
       "text": "CODE SPARK! Forty carts, four open lanes and a crowd that smells weakness. Dock crew, you're bagging. Hold the line!",
       "triggerBattleEncounterId": "encounter_code_spark",
-      "nextNodeId": "node_shift27_unloader"
+      "nextNodeId": "node_shift27_unloader",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift27_unloader",
@@ -8228,7 +8338,8 @@
       "side": "LEFT",
       "text": "Derrick's boot sends the sensor box swinging. The dome above the conveyor drops on its cable, strobe screaming 'IDLE INFRACTION', and its twin wakes up beside it!",
       "triggerBattleEncounterId": "encounter_sensor_meltdown",
-      "nextNodeId": "node_shift30_unloader"
+      "nextNodeId": "node_shift30_unloader",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift30_unloader",
@@ -8336,7 +8447,8 @@
       "changeSceneId": "scene_loading_dock",
       "text": "SHIFT 34 REGIONAL AUDITOR STANDOFF! District Auditor Vance inspects Receiving Bay 2 with a clipboard. Henderson tries to blame dock associates for trailer demurrage fees. Stand your ground!",
       "triggerBattleEncounterId": "encounter_auditor_standoff",
-      "nextNodeId": "node_shift34_unloader_victory"
+      "nextNodeId": "node_shift34_unloader_victory",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift34_unloader_victory",
@@ -8450,7 +8562,8 @@
       "side": "LEFT",
       "text": "CODE SPARK! All certified staff to the front! Your OLED shoppers can wait; these forty carts can't.",
       "triggerBattleEncounterId": "encounter_code_spark",
-      "nextNodeId": "node_shift27_specialist"
+      "nextNodeId": "node_shift27_specialist",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift27_specialist",
@@ -8531,7 +8644,8 @@
       "side": "LEFT",
       "text": "'Not my fault!' Chad yelps as the peg hooks scream again. Two ceiling domes drop on their cables, strobes sweeping the headphone wall.",
       "triggerBattleEncounterId": "encounter_sensor_meltdown",
-      "nextNodeId": "node_shift30_specialist"
+      "nextNodeId": "node_shift30_specialist",
+      "battleEnvironmentId": "electronics_counter"
     },
     {
       "id": "node_shift30_specialist",
@@ -8639,7 +8753,8 @@
       "changeSceneId": "scene_action_alley",
       "text": "SHIFT 34 REGIONAL AUDITOR STANDOFF! District Auditor Vance audits the Specialty Showcase. Henderson attempts to blame associates for inventory cycle count delays. Overcome the audit!",
       "triggerBattleEncounterId": "encounter_auditor_standoff",
-      "nextNodeId": "node_shift34_specialist_victory"
+      "nextNodeId": "node_shift34_specialist_victory",
+      "battleEnvironmentId": "electronics_counter"
     },
     {
       "id": "node_shift34_specialist_victory",
@@ -8704,9 +8819,24 @@
     {
       "id": "node_shift35_branch",
       "flagRoutes": [
-        { "requiredFlags": ["role_cashier"], "nextNodeId": "node_shift35_cashier" },
-        { "requiredFlags": ["role_unloader"], "nextNodeId": "node_shift35_unloader" },
-        { "requiredFlags": ["role_specialist"], "nextNodeId": "node_shift35_specialist" }
+        {
+          "requiredFlags": [
+            "role_cashier"
+          ],
+          "nextNodeId": "node_shift35_cashier"
+        },
+        {
+          "requiredFlags": [
+            "role_unloader"
+          ],
+          "nextNodeId": "node_shift35_unloader"
+        },
+        {
+          "requiredFlags": [
+            "role_specialist"
+          ],
+          "nextNodeId": "node_shift35_specialist"
+        }
       ],
       "speakerId": "narrator",
       "side": "CENTER_NARRATOR",
@@ -8960,7 +9090,8 @@
       "side": "LEFT",
       "text": "Clint snaps his fingers. Two Asset Protection officers step between you and your locker, bolt cutters out. Hold your ground.",
       "triggerBattleEncounterId": "encounter_ap_shakedown",
-      "nextNodeId": "node_shift37_stocker"
+      "nextNodeId": "node_shift37_stocker",
+      "battleEnvironmentId": "locker_room"
     },
     {
       "id": "node_shift37_stocker",
@@ -9269,7 +9400,8 @@
       "changeSceneId": "scene_security_office",
       "text": "SHIFT 46 LOSS PREVENTION INTERROGATION STANDOFF! Clint locks the heavy metal door behind you in the windowless security office. A typed confession sheet and a felony theft waiver sit under the harsh fluorescent lamp. Break Clint's interrogation!",
       "triggerBattleEncounterId": "encounter_loss_prevention_standoff",
-      "nextNodeId": "node_shift46_stocker_victory"
+      "nextNodeId": "node_shift46_stocker_victory",
+      "battleEnvironmentId": "security_office"
     },
     {
       "id": "node_shift46_stocker_victory",
@@ -9338,7 +9470,8 @@
       "side": "LEFT",
       "text": "Clint locks the audit box. Two Asset Protection officers close in on either side of Lane 4: 'Step away from the till.'",
       "triggerBattleEncounterId": "encounter_ap_shakedown",
-      "nextNodeId": "node_shift37_cashier"
+      "nextNodeId": "node_shift37_cashier",
+      "battleEnvironmentId": "checkout_lanes"
     },
     {
       "id": "node_shift37_cashier",
@@ -9646,7 +9779,8 @@
       "changeSceneId": "scene_security_office",
       "text": "SHIFT 46 LOSS PREVENTION INTERROGATION STANDOFF! Clint bolts the security door. 'We have you for sweethearting and till tampering. Sign this admission of restitution or I call the police.' Overcome Clint's psychological traps!",
       "triggerBattleEncounterId": "encounter_loss_prevention_standoff",
-      "nextNodeId": "node_shift46_cashier_victory"
+      "nextNodeId": "node_shift46_cashier_victory",
+      "battleEnvironmentId": "security_office"
     },
     {
       "id": "node_shift46_cashier_victory",
@@ -9715,7 +9849,8 @@
       "side": "LEFT",
       "text": "Clint nods once. The two guards reach for your toolbag before the bay camera can see what's in it. Don't let go.",
       "triggerBattleEncounterId": "encounter_ap_shakedown",
-      "nextNodeId": "node_shift37_unloader"
+      "nextNodeId": "node_shift37_unloader",
+      "battleEnvironmentId": "loading_dock"
     },
     {
       "id": "node_shift37_unloader",
@@ -9955,7 +10090,8 @@
       "changeSceneId": "scene_security_office",
       "text": "SHIFT 46 LOSS PREVENTION INTERROGATION STANDOFF! Clint slams the interrogation door shut: 'You signed the bill of lading and you moved the skid. Confess to grand theft right now or leave here in handcuffs.' Overcome Clint!",
       "triggerBattleEncounterId": "encounter_loss_prevention_standoff",
-      "nextNodeId": "node_shift46_unloader_victory"
+      "nextNodeId": "node_shift46_unloader_victory",
+      "battleEnvironmentId": "security_office"
     },
     {
       "id": "node_shift46_unloader_victory",
@@ -10024,7 +10160,8 @@
       "side": "LEFT",
       "text": "Clint holds out his palm for your key ring. Two Asset Protection officers move to block the counter gate. Keep the keys.",
       "triggerBattleEncounterId": "encounter_ap_shakedown",
-      "nextNodeId": "node_shift37_specialist"
+      "nextNodeId": "node_shift37_specialist",
+      "battleEnvironmentId": "electronics_counter"
     },
     {
       "id": "node_shift37_specialist",
@@ -10265,7 +10402,8 @@
       "changeSceneId": "scene_security_office",
       "text": "SHIFT 46 LOSS PREVENTION INTERROGATION STANDOFF! Clint slams the metal door shut: 'Camera in your coat, missing merchandise on your shift. Sign this confession of grand larceny or leave in squad car backseats.' Overcome Clint!",
       "triggerBattleEncounterId": "encounter_loss_prevention_standoff",
-      "nextNodeId": "node_shift46_specialist_victory"
+      "nextNodeId": "node_shift46_specialist_victory",
+      "battleEnvironmentId": "security_office"
     },
     {
       "id": "node_shift46_specialist_victory",
@@ -10331,9 +10469,24 @@
     {
       "id": "node_shift47_branch",
       "flagRoutes": [
-        { "requiredFlags": ["role_cashier"], "nextNodeId": "node_shift47_cashier" },
-        { "requiredFlags": ["role_unloader"], "nextNodeId": "node_shift47_unloader" },
-        { "requiredFlags": ["role_specialist"], "nextNodeId": "node_shift47_specialist" }
+        {
+          "requiredFlags": [
+            "role_cashier"
+          ],
+          "nextNodeId": "node_shift47_cashier"
+        },
+        {
+          "requiredFlags": [
+            "role_unloader"
+          ],
+          "nextNodeId": "node_shift47_unloader"
+        },
+        {
+          "requiredFlags": [
+            "role_specialist"
+          ],
+          "nextNodeId": "node_shift47_specialist"
+        }
       ],
       "speakerId": "narrator",
       "side": "CENTER_NARRATOR",
@@ -10620,7 +10773,8 @@
       "side": "RIGHT",
       "text": "A flashlight beam hits the torn slips in your hands. Todd, with a lockdown guard at his shoulder: 'Those are corporate property, kid. Hand them over.'",
       "triggerBattleEncounterId": "encounter_lockdown_aisle4",
-      "nextNodeId": "node_shift49_stocker"
+      "nextNodeId": "node_shift49_stocker",
+      "battleEnvironmentId": "lockdown_floor"
     },
     {
       "id": "node_shift49_stocker",
@@ -10864,7 +11018,8 @@
       "side": "LEFT",
       "text": "Between you and the manager's suite: Cheryl, two lockdown guards, and a clipboard of termination forms. Donna grips her flashlight: 'Together, rookie.'",
       "triggerBattleEncounterId": "encounter_last_line",
-      "nextNodeId": "node_shift54_stocker"
+      "nextNodeId": "node_shift54_stocker",
+      "battleEnvironmentId": "lockdown_backhall"
     },
     {
       "id": "node_shift54_stocker",
@@ -11022,7 +11177,8 @@
       "side": "LEFT",
       "text": "The cash office door clicks. Marsha, a lockdown guard behind her, sees the drop slips in your hand: 'Put those back, {hero}. Now.'",
       "triggerBattleEncounterId": "encounter_lockdown_cash_office",
-      "nextNodeId": "node_shift49_cashier"
+      "nextNodeId": "node_shift49_cashier",
+      "battleEnvironmentId": "cash_office"
     },
     {
       "id": "node_shift49_cashier",
@@ -11261,7 +11417,8 @@
       "side": "RIGHT",
       "text": "Cheryl and two lockdown guards block the concourse with a cart of termination forms. Brenda cracks her knuckles: 'Twelve cashiers behind you, kid.'",
       "triggerBattleEncounterId": "encounter_last_line",
-      "nextNodeId": "node_shift54_cashier"
+      "nextNodeId": "node_shift54_cashier",
+      "battleEnvironmentId": "lockdown_backhall"
     },
     {
       "id": "node_shift54_cashier",
@@ -11417,7 +11574,8 @@
       "side": "LEFT",
       "text": "A flashlight clicks on in the dark office. Derrick, keys revoked since Shift 22, steps out with a lockdown guard: 'Henderson says I get my forklift card back if that file walks out with me.'",
       "triggerBattleEncounterId": "encounter_lockdown_dock",
-      "nextNodeId": "node_shift49_unloader"
+      "nextNodeId": "node_shift49_unloader",
+      "battleEnvironmentId": "lockdown_backhall"
     },
     {
       "id": "node_shift49_unloader",
@@ -11659,7 +11817,8 @@
       "side": "RIGHT",
       "text": "At the end of Action Alley, Cheryl steps out with two lockdown guards and a stack of termination forms: 'Anyone past this line is resigning without notice.' Mack doesn't slow down.",
       "triggerBattleEncounterId": "encounter_last_line",
-      "nextNodeId": "node_shift54_unloader"
+      "nextNodeId": "node_shift54_unloader",
+      "battleEnvironmentId": "lockdown_backhall"
     },
     {
       "id": "node_shift54_unloader",
@@ -11817,7 +11976,8 @@
       "side": "LEFT",
       "text": "The server room door bangs open. Chad, a lockdown guard at his back, sees the progress bar on your screen: 'Pull the plug. NOW.'",
       "triggerBattleEncounterId": "encounter_lockdown_server",
-      "nextNodeId": "node_shift49_specialist"
+      "nextNodeId": "node_shift49_specialist",
+      "battleEnvironmentId": "server_room"
     },
     {
       "id": "node_shift49_specialist",
@@ -12059,7 +12219,8 @@
       "side": "RIGHT",
       "text": "Cheryl and two lockdown guards stand between the specialty crew and the suite, termination forms fanned like a hand of cards. Julian pockets the brass keys: 'After you.'",
       "triggerBattleEncounterId": "encounter_last_line",
-      "nextNodeId": "node_shift54_specialist"
+      "nextNodeId": "node_shift54_specialist",
+      "battleEnvironmentId": "lockdown_backhall"
     },
     {
       "id": "node_shift54_specialist",
@@ -12130,7 +12291,8 @@
       "changeSceneId": "scene_manager_office",
       "text": "SHIFT 55 THE EXECUTIVE LOCKDOWN SHOWDOWN! Store Manager Henderson throws open his office door, eyes wild and sweat drenching his corporate collar. Behind him, shredded papers cover the carpet and a red duffel bag sits half-packed. 'You ungrateful grunts think you can ruin my twenty-year retail career?! You don't leave this store alive without signing my non-disclosure agreements!' Defeat Store Manager Henderson!",
       "triggerBattleEncounterId": "encounter_henderson_showdown",
-      "nextNodeId": "node_shift55_victory"
+      "nextNodeId": "node_shift55_victory",
+      "battleEnvironmentId": "manager_suite"
     },
     {
       "id": "node_shift55_victory",
