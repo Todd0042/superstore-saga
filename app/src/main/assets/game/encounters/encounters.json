@@ -194,8 +194,8 @@
           "subtitle": "The Desperate Executive",
           "isTargeted": true,
           "atbGauge": 0.5,
-          "hp": 1891,
-          "attack": 19
+          "hp": 2099,
+          "attack": 18
         }
       ],
       "bossPhases": [
@@ -223,7 +223,7 @@
           "name": "The Screamer",
           "isTargeted": true,
           "atbGauge": 0.45,
-          "hp": 1072,
+          "hp": 1115,
           "attack": 32
         }
       ],
@@ -244,24 +244,24 @@
           "name": "Binder Vanguard",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 127,
-          "attack": 24
+          "hp": 134,
+          "attack": 20
         },
         {
           "templateId": "extreme_couponer",
           "id": "clopen_couponer_02",
           "name": "Coupon Stacker",
           "atbGauge": 0.3,
-          "hp": 127,
-          "attack": 24
+          "hp": 134,
+          "attack": 20
         },
         {
           "templateId": "karen_customer",
           "id": "clopen_karen",
           "name": "Early-Bird Complainer",
           "atbGauge": 0.2,
-          "hp": 156,
-          "attack": 19
+          "hp": 165,
+          "attack": 16
         }
       ],
       "environmentId": "checkout_lanes"
@@ -281,7 +281,7 @@
           "name": "Case Banger",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 179,
+          "hp": 158,
           "attack": 20
         },
         {
@@ -289,7 +289,7 @@
           "id": "case_banger_02",
           "name": "Demo Unit Demander",
           "atbGauge": 0.3,
-          "hp": 179,
+          "hp": 158,
           "attack": 20
         },
         {
@@ -297,7 +297,7 @@
           "id": "case_crowd",
           "name": "Launch-Day Crowd",
           "atbGauge": 0.2,
-          "hp": 110,
+          "hp": 97,
           "attack": 17
         }
       ],
@@ -362,7 +362,7 @@
           "isTargeted": true,
           "atbGauge": 0.4,
           "hp": 226,
-          "attack": 15
+          "attack": 18
         },
         {
           "templateId": "overtime_screamer",
@@ -370,7 +370,7 @@
           "name": "Cart Convoy",
           "atbGauge": 0.3,
           "hp": 226,
-          "attack": 15
+          "attack": 18
         },
         {
           "templateId": "karen_customer",
@@ -378,7 +378,7 @@
           "name": "Line-Cutter",
           "atbGauge": 0.2,
           "hp": 359,
-          "attack": 18
+          "attack": 21
         }
       ],
       "environmentId": "checkout_lanes"
@@ -399,7 +399,7 @@
           "isTargeted": true,
           "atbGauge": 0.4,
           "hp": 176,
-          "attack": 24
+          "attack": 23
         },
         {
           "templateId": "shrink_sentinel",
@@ -407,7 +407,7 @@
           "name": "Twin Sentinel",
           "atbGauge": 0.25,
           "hp": 176,
-          "attack": 24
+          "attack": 23
         }
       ],
       "environmentId": "action_alley"
@@ -515,16 +515,16 @@
           "name": "Marsha",
           "isTargeted": true,
           "atbGauge": 0.45,
-          "hp": 481,
-          "attack": 23
+          "hp": 338,
+          "attack": 26
         },
         {
           "templateId": "asset_protection_officer",
           "id": "lockdown_guard",
           "name": "Lockdown Guard",
           "atbGauge": 0.3,
-          "hp": 301,
-          "attack": 20
+          "hp": 212,
+          "attack": 23
         }
       ],
       "environmentId": "cash_office"
@@ -544,16 +544,16 @@
           "name": "Chad",
           "isTargeted": true,
           "atbGauge": 0.45,
-          "hp": 490,
-          "attack": 19
+          "hp": 394,
+          "attack": 25
         },
         {
           "templateId": "asset_protection_officer",
           "id": "lockdown_guard",
           "name": "Lockdown Guard",
           "atbGauge": 0.3,
-          "hp": 319,
-          "attack": 17
+          "hp": 256,
+          "attack": 22
         }
       ],
       "environmentId": "server_room"
