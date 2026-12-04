@@ -4,7 +4,7 @@
   "title": "Freight Unloader",
   "subtitle": "Loading Dock Juggernaut",
   "description": "Heavy industrial receiving powerhouse. Masters pallet jacks, stretch wrap containment, and hydraulic baler compaction.",
-  "startingHp": 700,
+  "startingHp": 620,
   "startingSpeed": 35,
   "startingBaseAttack": 30,
   "preferredSchool": "PHYSICAL",

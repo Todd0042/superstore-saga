@@ -191,7 +191,7 @@
       "id": "spell_drawer_smash",
       "name": "Drawer Smash",
       "school": "CRYOMANCY",
-      "basePower": 72,
+      "basePower": 74,
       "description": "Violently shoves the steel cash drawer shut with a deafening clang.",
       "exampleChant": "Drawer smash the till!",
       "aliases": ["smash", "drawer", "cash", "clang", "drawer slam"]
@@ -219,7 +219,7 @@
       "id": "spell_cart_push",
       "name": "Cart Push",
       "school": "PYROMANCY",
-      "basePower": 38,
+      "basePower": 55,
       "description": "Drives a train of nested shopping carts through congested aisles.",
       "exampleChant": "Cart push the aisle!",
       "aliases": ["cart", "push", "shove", "line"]
@@ -237,7 +237,7 @@
       "id": "spell_pallet_crush",
       "name": "Pallet Crush",
       "school": "PHYSICAL",
-      "basePower": 90,
+      "basePower": 84,
       "description": "Drops hydraulic forks with bone-rattling force.",
       "exampleChant": "Pallet crush weight!",
       "aliases": ["pallet", "crush", "forks", "drop"]
@@ -256,7 +256,7 @@
       "id": "spell_baler_grind",
       "name": "Baler Grind",
       "school": "ELECTROMANCY",
-      "basePower": 95,
+      "basePower": 88,
       "description": "Activates the 20-ton hydraulic baler ram with a groaning crunch.",
       "exampleChant": "Baler grind cardboard!",
       "aliases": ["baler", "grind", "compress", "crush cardboard"]
@@ -286,7 +286,7 @@
       "id": "spell_escalate",
       "name": "Escalate",
       "school": "HOLY",
-      "basePower": 62,
+      "basePower": 72,
       "description": "Goes over their head: 'Let me get my supervisor on the line.'",
       "exampleChant": "Escalate to my supervisor!",
       "aliases": ["escalate", "escalation", "supervisor", "get a manager", "chain of command"]
@@ -295,7 +295,7 @@
       "id": "spell_by_the_book",
       "name": "By the Book",
       "school": "CRYOMANCY",
-      "basePower": 64,
+      "basePower": 72,
       "description": "Recites the handbook, section and subsection, in a voice like a closing freezer door.",
       "exampleChant": "By the book, section four!",
       "aliases": ["by the book", "handbook", "rulebook", "section", "regulation"]
@@ -313,7 +313,7 @@
       "id": "spell_express_lane",
       "name": "Express Lane",
       "school": "PYROMANCY",
-      "basePower": 40,
+      "basePower": 55,
       "hitsAll": true,
       "description": "Flips on the express light and waves the whole line through at double speed.",
       "exampleChant": "Express lane, next in line!",
@@ -323,12 +323,12 @@
       "id": "spell_flash_sale",
       "name": "Flash Sale",
       "school": "PYROMANCY",
-      "basePower": 40,
+      "basePower": 55,
       "hitsAll": true,
       "description": "Announces a ten-minute flash sale three aisles away; the crowd stampedes off after it.",
       "exampleChant": "Flash sale, aisle nine!",
       "aliases": ["flash sale", "flash", "doorbuster", "sale"]
     },
-    { "id": "spell_closing_pitch", "name": "Closing Pitch", "school": "SHADOW", "basePower": 70, "description": "Corners the customer with the one closing line every specialist learns in their first week.", "exampleChant": "Closing pitch, sign today!", "aliases": ["closing", "close the deal", "pitch", "seal it"] }
+    { "id": "spell_closing_pitch", "name": "Closing Pitch", "school": "SHADOW", "basePower": 72, "description": "Corners the customer with the one closing line every specialist learns in their first week.", "exampleChant": "Closing pitch, sign today!", "aliases": ["closing", "close the deal", "pitch", "seal it"] }
   ]
 }
