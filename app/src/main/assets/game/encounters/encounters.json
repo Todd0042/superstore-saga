@@ -165,7 +165,7 @@
           "isTargeted": true,
           "atbGauge": 0.45,
           "hp": 1339,
-          "attack": 29
+          "attack": 27
         }
       ],
       "bossPhases": [
@@ -195,7 +195,7 @@
           "isTargeted": true,
           "atbGauge": 0.5,
           "hp": 1891,
-          "attack": 18
+          "attack": 19
         }
       ],
       "bossPhases": [
@@ -223,8 +223,8 @@
           "name": "The Screamer",
           "isTargeted": true,
           "atbGauge": 0.45,
-          "hp": 1031,
-          "attack": 40
+          "hp": 1072,
+          "attack": 32
         }
       ],
       "environmentId": "loading_dock"
@@ -244,24 +244,24 @@
           "name": "Binder Vanguard",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 163,
-          "attack": 20
+          "hp": 127,
+          "attack": 24
         },
         {
           "templateId": "extreme_couponer",
           "id": "clopen_couponer_02",
           "name": "Coupon Stacker",
           "atbGauge": 0.3,
-          "hp": 163,
-          "attack": 20
+          "hp": 127,
+          "attack": 24
         },
         {
           "templateId": "karen_customer",
           "id": "clopen_karen",
           "name": "Early-Bird Complainer",
           "atbGauge": 0.2,
-          "hp": 201,
-          "attack": 16
+          "hp": 156,
+          "attack": 19
         }
       ],
       "environmentId": "checkout_lanes"
@@ -281,24 +281,24 @@
           "name": "Case Banger",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 148,
-          "attack": 26
+          "hp": 179,
+          "attack": 20
         },
         {
           "templateId": "karen_customer",
           "id": "case_banger_02",
           "name": "Demo Unit Demander",
           "atbGauge": 0.3,
-          "hp": 148,
-          "attack": 26
+          "hp": 179,
+          "attack": 20
         },
         {
           "templateId": "overtime_screamer",
           "id": "case_crowd",
           "name": "Launch-Day Crowd",
           "atbGauge": 0.2,
-          "hp": 91,
-          "attack": 21
+          "hp": 110,
+          "attack": 17
         }
       ],
       "environmentId": "electronics_counter"
@@ -362,7 +362,7 @@
           "isTargeted": true,
           "atbGauge": 0.4,
           "hp": 226,
-          "attack": 14
+          "attack": 15
         },
         {
           "templateId": "overtime_screamer",
@@ -370,7 +370,7 @@
           "name": "Cart Convoy",
           "atbGauge": 0.3,
           "hp": 226,
-          "attack": 14
+          "attack": 15
         },
         {
           "templateId": "karen_customer",
@@ -378,7 +378,7 @@
           "name": "Line-Cutter",
           "atbGauge": 0.2,
           "hp": 359,
-          "attack": 17
+          "attack": 18
         }
       ],
       "environmentId": "checkout_lanes"
@@ -515,16 +515,16 @@
           "name": "Marsha",
           "isTargeted": true,
           "atbGauge": 0.45,
-          "hp": 390,
-          "attack": 28
+          "hp": 481,
+          "attack": 23
         },
         {
           "templateId": "asset_protection_officer",
           "id": "lockdown_guard",
           "name": "Lockdown Guard",
           "atbGauge": 0.3,
-          "hp": 244,
-          "attack": 24
+          "hp": 301,
+          "attack": 20
         }
       ],
       "environmentId": "cash_office"
@@ -544,16 +544,16 @@
           "name": "Chad",
           "isTargeted": true,
           "atbGauge": 0.45,
-          "hp": 429,
-          "attack": 18
+          "hp": 490,
+          "attack": 19
         },
         {
           "templateId": "asset_protection_officer",
           "id": "lockdown_guard",
           "name": "Lockdown Guard",
           "atbGauge": 0.3,
-          "hp": 279,
-          "attack": 16
+          "hp": 319,
+          "attack": 17
         }
       ],
       "environmentId": "server_room"
@@ -574,7 +574,7 @@
           "isTargeted": true,
           "atbGauge": 0.45,
           "hp": 217,
-          "attack": 15
+          "attack": 16
         },
         {
           "templateId": "asset_protection_officer",
