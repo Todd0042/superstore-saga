@@ -304,7 +304,7 @@
       "id": "spell_strength_in_numbers",
       "name": "Strength in Numbers",
       "school": "NATURE",
-      "basePower": 80,
+      "basePower": 72,
       "description": "The whole crew steps up behind you, and nobody in front of you can pretend you're alone.",
       "exampleChant": "Strength in numbers, crew with me!",
       "aliases": ["strength in numbers", "numbers", "together", "solidarity", "crew"]
